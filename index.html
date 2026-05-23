@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dream Cafe ☁️</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>Dream Cafe ☁️</h1>
+
+<ul>
+
+<li><a href="#home">Home</a></li>
+<li><a href="#booking">Booking</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#checkout">Checkout</a></li>
+<li><a href="#about">About</a></li>
+
+</ul>
+
+</nav>
+
+
+<section id="home" class="page">
+
+<h1>Welcome To Dream Cafe ☁️</h1>
+
+<p>Fresh food, desserts and memorable moments ❤️</p>
+
+<button class="btn">
+Explore Menu
+</button>
+
+</section>
+
+
+
+<section id="booking" class="page">
+
+<h1>Table Booking 🍽️</h1>
+
+<input type="text" placeholder="Enter Name">
+
+<input type="email" placeholder="Enter Email">
+
+<input type="date">
+
+<input type="time">
+
+<input type="number" placeholder="No of Persons">
+
+<button class="btn">
+Book Table
+</button>
+
+</section>
+
+
+
+<section id="menu" class="page">
+
+<h1 class="section-title">
+Special Menu 🍔
+</h1>
+
+<div class="menu-grid">
+
+
+<div class="card">
+
+<img src="https://t3.ftcdn.net/jpg/19/01/44/22/360_F_1901442251_UfrTMhLI1Xtmlqj88Yl14Gr2xqPYyOeN.jpg">
+
+<h3>Burger Combo 🍔</h3>
+
+<div class="price">₹299</div>
+
+<p>Cheese Burger + Fries + Coke</p>
+
+<div class="offer">
+🔥20% OFF
+</div>
+
+<button class="btn"
+onclick="addCart('Burger Combo',299)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://static.vecteezy.com/system/resources/thumbnails/057/935/035/small/a-pizza-with-cheese-and-toppings-on-a-wooden-board-photo.jpg">
+
+<h3>Pizza 🍕</h3>
+
+<div class="price">₹799</div>
+
+<p>Cheese Pizza + Coke</p>
+
+<button class="btn"
+onclick="addCart('Pizza',799)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://thumbs.dreamstime.com/b/spicy-chicken-biryani-traditional-pot-mouthwatering-served-filled-tender-pieces-flavorful-spices-image-captures-322454670.jpg">
+
+<h3>Biriyani 🍛</h3>
+
+<div class="price">₹299</div>
+
+<p>Chicken Dum Biriyani</p>
+
+<button class="btn"
+onclick="addCart('Biriyani',299)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://ik.imagekit.io/saubldfer/hamstech-blog/wp-content/uploads/2021/09/Title-Image.jpg">
+
+<h3>South Indian Breakfast 🍽️</h3>
+
+<div class="price">₹499</div>
+
+<p>Idly + Dosa + Vada + Coffee</p>
+
+<button class="btn"
+onclick="addCart('South Indian Breakfast',499)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://insanelygoodrecipes.com/wp-content/uploads/2021/01/Bowl-of-Salad.png">
+
+<h3>Healthy Salad 🥗</h3>
+
+<div class="price">₹279</div>
+
+<div class="offer">
+💚 Healthy Combo
+</div>
+
+<button class="btn"
+onclick="addCart('Healthy Salad',279)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://www.shutterstock.com/image-photo/healthy-tandoori-chicken-served-paratha-600w-1199923711.jpg">
+
+<h3>Paratha Grill Chicken 🍗</h3>
+
+<div class="price">₹399</div>
+
+<button class="btn"
+onclick="addCart('Paratha Grill Chicken',399)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://snapcalorie-webflow-website.s3.us-east-2.amazonaws.com/media/food_pics_v2/medium/mutton_mandi.jpg">
+
+<h3>Mutton Manthi Biriyani 🍖</h3>
+
+<div class="price">₹699</div>
+
+<div class="offer">
+👨‍👩‍👧 Family Combo
+</div>
+
+<button class="btn"
+onclick="addCart('Mutton Manthi Biriyani',699)">
+Add Item
+</button>
+
+</div>
+
+
+
+<div class="card">
+
+<img src="https://foodhub.scene7.com/is/image/woolworthsltdprod/2101-pancakes-with-mixed-berries?wid=1300&hei=1300&fmt=png-alpha&resMode=sharp2&qlt=100">
+
+<h3>Pancake Icecream 🍨</h3>
+
+<div class="price">₹399</div>
+
+<p>Vanilla Pancake Dessert</p>
+
+<button class="btn"
+onclick="addCart('Pancake Icecream',399)">
+Add Item
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<section id="checkout">
+
+<h1>Checkout 🛒</h1>
+
+<div class="cart-section">
+
+<div id="cartItems"></div>
+
+<h2>
+Total ₹<span id="total">0</span>
+</h2>
+
+</div>
+
+</section>
+
+
+
+<section id="about">
+
+<h1>About Us ❤️</h1>
+
+<p>
+
+Dream Cafe serves fresh foods, desserts, drinks and family meals with a modern atmosphere.
+
+</p>
+
+<p>
+
+Open Daily: 9 AM - 11 PM
+
+</p>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
